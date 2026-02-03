@@ -2,7 +2,7 @@ const express = require('express');
 const cors = require('cors');
 require('dotenv').config();
 require('./config/database');
-require('./config/firebase'); // Initialize Firebase
+// require('./config/firebase'); // Initialize Firebase - commented out as not configured
 
 const app = express();
 app.use(cors());
