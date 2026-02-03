@@ -3,6 +3,7 @@ node_modules/
 dist/
 .expo/
 .expo-shared/
+web-build/
 npm-debug.log
 .env
 .vscode/
